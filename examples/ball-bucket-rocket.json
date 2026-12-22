@@ -1,0 +1,16 @@
+{
+  "size": [720, 900],
+  "fps": 30,
+  "screen": { "across": 48 },
+  "lights": [
+    { "kind": "lamp", "position": [-3.6, 0.6, 1.0], "strength": 1.1, "orbit": { "axis": [0, 0.2, 1], "period": 4 } },
+    { "kind": "sky", "strength": 0.1 }
+  ],
+  "steps": [
+    { "to": "ball", "caption": "A ball, lit by a real lamp.", "hold": 2.5 },
+    { "to": "bucket", "change": { "path": "drift", "seconds": 0.6 }, "caption": "The same dots become a bucket.", "hold": 2 },
+    { "to": "rocket", "change": { "path": "swirl", "seconds": 0.7 }, "caption": "Then a rocket.", "hold": 2 },
+    { "to": { "text": "3D-DOTS" }, "change": { "path": "burst", "seconds": 0.6 }, "caption": "Then a word.", "hold": 1.5 },
+    { "to": "ball", "change": { "path": "drift", "seconds": 0.6 }, "caption": "And back to the ball.", "hold": 2 }
+  ]
+}
